@@ -17,7 +17,6 @@
 // user_want_tag.style.textAlign = "center";
 // document.body.appendChild(user_want_tag);
 
-
 // quiz 2
 // 유저에게 좋아하는 음식들 입력받고
 // 음식들을 각각 버튼 태그로 만들고
@@ -25,13 +24,21 @@
 // ex) apple kiwi banana mango grape watermelon melon orange
 const user_food = prompt("좋아하는 음식들을 입력해주세요(공백으로 분리해서):");
 const food_arr = user_food.split(" ");
-const color_arr = ["red", "orange", "yellow", "green", "blue", "indigo", "violet"];
+const color_arr = [
+  "red",
+  "orange",
+  "yellow",
+  "green",
+  "blue",
+  "indigo",
+  "violet",
+];
 
-food_arr.forEach((x, i) => { 
-  const temp = document.createElement("button")
+food_arr.forEach((x, i) => {
+  const temp = document.createElement("button");
   temp.innerHTML = x;
   temp.style.backgroundColor = color_arr[i % 7];
-  return document.body.appendChild(temp);
+  document.body.appendChild(temp);
 });
 
-// 배열 요소를  변경하는게 아닌 훑기만 한다면 .map()이 아닌 .forEach()를 쓰는 것이 낫다
+// 배열 요소를  변경하는게 아닌 훑기만 한다면 .map()이 아닌 .forEach()를 쓰는 것이 낫다 (forEach는 return이 필요없음 = 반환값이 없다)

@@ -6,7 +6,12 @@
 // 기준은? 스스로 만들어야지...
 const mulitply_3 = (x) => {
   return x * 3;
-}
+};
 const test = [1, 2, 3, 4, 5].map(mulitply_3);
 // window.console.log(test);
 console.log(test);
+
+// const test = [1, 2, 3, 4, 5].map((x) => {
+//   return x * 3;
+// });
+// console.log(test);
